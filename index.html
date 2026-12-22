@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="green" data-sfx="on">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohan Kolte // r0n — AI, Cloud &amp; Threat Intelligence Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Hardware Phosphor Grain & CRT Scanlines -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!-- Minimal Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <nav class="topbar-nav" aria-label="Section quick jump">
+        <a href="#terminal-section" class="nav-link">~/shell</a>
+        <a href="#experience-section" class="nav-link hide-sm">~/exp</a>
+        <a href="#projects-section" class="nav-link hide-sm">~/projects</a>
+        <a href="#skills-section" class="nav-link hide-sm">~/certs</a>
+        <a href="#writeups-section" class="nav-link hide-sm">~/articles</a>
+      </nav>
+
+      <nav class="topbar-controls" aria-label="Terminal controls">
+        <div class="theme-switcher" role="group" aria-label="Phosphor color">
+          <button class="theme-btn active" data-set-theme="green" title="P39 Green">GRN</button>
+          <button class="theme-btn" data-set-theme="amber" title="P3 Amber">AMB</button>
+          <button class="theme-btn" data-set-theme="cyan" title="Cyan">CYN</button>
+          <button class="theme-btn" data-set-theme="red" title="Crimson">RED</button>
+        </div>
+        <button id="focus-shell-btn" class="ctrl-btn accent" title="Focus Shell (/)">&gt;_</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO SECTION -->
+    <section class="hero" id="top">
+      <div class="prompt-line" aria-label="Terminal prompt">
+        <span id="hero-handle" class="prompt-host">rohan@kolte</span><span class="prompt-sep">:~$</span>
+        <span class="prompt-cmd">whoami</span>
+        <span class="cursor-block" aria-hidden="true"></span>
+      </div>
+
+      <!-- Clean Operator Avatar -->
+      <div class="avatar-wrap">
+        <div class="avatar-circle" aria-label="Operator Avatar">
+          <img src="avatar.png" alt="Portrait of Rohan Kolte" class="avatar-img" width="448" height="448" />
+        </div>
+      </div>
+
+      <h1 id="hero-name" class="hero-name scramble-target">Kaelen Vance</h1>
+      <p id="hero-title" class="hero-subtitle"></p>
+      <p id="hero-bio" class="hero-bio"></p>
+
+      <div class="hero-pills">
+        <span class="pill">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+          <span id="hero-location">San Francisco, CA</span>
+        </span>
+        <button id="copy-email-btn" class="pill pill-interactive" title="Copy Gmail address">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span id="hero-email">Gmail</span>
+          <span class="pill-hint">COPY</span>
+        </button>
+      </div>
+
+      <div id="hero-links" class="hero-links"></div>
+    </section>
+
+    <!-- MINIMAL HAIRLINE METRICS -->
+    <section id="metrics-grid" class="metrics-grid reveal-card" aria-label="Security Metrics"></section>
+
+    <!-- INTERACTIVE TERMINAL SHELL -->
+    <section class="term-card shell-card reveal-card" id="terminal-section" aria-label="Interactive Terminal">
+      <div class="card-header shell-header">
+        <div class="card-title-group">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </span>
+          <h2>Shell</h2>
+          <span class="badge-inline">tty0 · press /</span>
+        </div>
+        <div class="shell-quick-chips">
+          <button class="chip-btn" data-cmd="help">help</button>
+          <button class="chip-btn" data-cmd="nmap --cloud">scan</button>
+          <button class="chip-btn" data-cmd="cat intel">intel</button>
+          <button class="chip-btn" data-cmd="contact">contact</button>
+          <button class="chip-btn" data-cmd="clear">clear</button>
+        </div>
+      </div>
+
+      <div id="shell-output" class="shell-output" role="log" aria-live="polite"></div>
+
+      <form id="shell-form" class="shell-input-row" autocomplete="off">
+        <label for="shell-input" class="shell-prompt">r0n-afk:~$ </label>
+        <input
+          id="shell-input"
+          type="text"
+          spellcheck="false"
+          autocapitalize="off"
+          placeholder="help · scan · cat intel · contact · theme amber · clear"
+        />
+      </form>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section class="term-card reveal-card" id="experience-section">
+      <div class="card-header">
+        <div class="card-title-group">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </span>
+          <h2 class="scramble-target">Experience &amp; Education</h2>
+        </div>
+        <span class="section-cmd">cat /var/log/career.log</span>
+      </div>
+      <div id="experience-list" class="timeline"></div>
+    </section>
+
+    <!-- THREAT FINDINGS & LAB ADVISORIES -->
+    <section class="term-card reveal-card" id="advisories-section">
+      <div class="card-header">
+        <div class="card-title-group">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </span>
+          <h2 class="scramble-target">Threat &amp; Lab Findings</h2>
+        </div>
+        <span class="section-cmd">grep -E "LLM|IAM|TTP" ./intel</span>
+      </div>
+      <div id="advisories-list" class="advisories-list"></div>
+    </section>
+
+    <!-- ARSENAL & PROJECTS -->
+    <section class="term-card reveal-card" id="projects-section">
+      <div class="card-header">
+        <div class="card-title-group">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </span>
+          <h2 class="scramble-target">Security Projects</h2>
+        </div>
+        <div id="project-filters" class="filter-group" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="ALL">ALL</button>
+          <button class="filter-btn" data-filter="CLOUD">CLOUD</button>
+          <button class="filter-btn" data-filter="THREAT INTEL">CTI</button>
+          <button class="filter-btn" data-filter="AI SECURITY">AI SEC</button>
+        </div>
+      </div>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <!-- CAPABILITIES & CERTS -->
+    <section class="term-card reveal-card" id="skills-section">
+      <div class="card-header">
+        <div class="card-title-group">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+          </span>
+          <h2 class="scramble-target">Specializations &amp; Certifications</h2>
+        </div>
+        <span class="section-cmd">ls -la /opt/domains</span>
+      </div>
+      <div id="skills-grid" class="skills-grid"></div>
+      <div class="certs-divider"></div>
+      <div id="certs-grid" class="certs-grid"></div>
+    </section>
+
+    <!-- FIELD NOTES -->
+    <section class="term-card reveal-card" id="writeups-section">
+      <div class="card-header">
+        <div class="card-title-group">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </span>
+          <h2 class="scramble-target">Medium Article &amp; Writeups</h2>
+        </div>
+        <span class="section-cmd">tail -n 3 ~/medium.rss</span>
+      </div>
+      <div id="writeups-list" class="writeups-list"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-pgp">
+        <span class="muted">PGP:</span>
+        <code id="footer-pgp-code"></code>
+      </div>
+      <p class="footer-note">
+        <span>[EOF]</span> AI Security · Cloud Security · Cyber Threat Intelligence.
+        <a href="#top" class="back-top">cd ~</a>
+      </p>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <span id="modal-date" class="mono-xs muted"></span>
+        <button id="modal-close" class="ctrl-btn" aria-label="Close modal">[ESC]</button>
+      </div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <div id="modal-tags" class="modal-tags"></div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
