@@ -91,7 +91,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       category: "CLOUD SECURITY",
-      items: ["AWS (IAM, S3, EC2, RDS, VPC, STS)", "Prowler", "ScoutSuite", "Docker", "CIS · ISO 27001 · SOC 2", "Linux (Ubuntu, Debian)", "Windows", "VMware vSphere", "VirtualBox", "TCP/IP · DNS · NAT · VPN", "VLANs · Inter-VLAN routing", "Subnetting (CIDR) · ACLs · DHCP", "Topology design", "Bash", "Git & GitHub", "SQL (MySQL, PostgreSQL)"]
+      items: ["AWS (IAM, S3, EC2, RDS, VPC, STS)", "Prowler", "ScoutSuite", "Docker", "CIS · ISO 27001 · SOC 2", "Linux (Ubuntu, Debian)", "Windows", "VMware vSphere", "VirtualBox", "TCP/IP · DNS · NAT · VPN", "Topology design", "Bash", "Git & GitHub", "SQL (MySQL, PostgreSQL)"]
     },
     {
       category: "THREAT INTELLIGENCE",
