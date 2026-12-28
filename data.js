@@ -87,7 +87,7 @@ window.PORTFOLIO_DATA = {
   skills: [
     {
       category: "AI SECURITY",
-      items: ["Prompt-injection red-teaming", "Agent tool-use safety", "Rule of Two", "Human-approval gates", "LLM security testing", "Prompt Injection Testing", "Burp Suite", "Python"]
+      items: ["Prompt-injection red-teaming", "Agent tool-use safety", "Rule of Two", "Human-approval gates", "LLM security testing", "Prompt Injection Testing", "OWASP LLM Top 10", "Garak", "PyRIT", "Burp Suite", "Python"]
     },
     {
       category: "CLOUD SECURITY",
